@@ -2,7 +2,7 @@
 
 ## What it is for?
     A Sample MVC-Project Blog Web App 
-    Create a simple blog web app experiencing the concept one page-application.
+    Create a simple blog web app experiencing the Single Page Application (SPA) concept.
 
 
 
