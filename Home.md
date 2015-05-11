@@ -24,9 +24,10 @@
     ◦ Comments can be deleted by authors 
 
 • This code is meant to be a first development that use PHP on the back-end and angularJs on the front-end. 
-1.     1. ◦ Do not rush 
-1.     2. ◦ Do not cut corners 
-1.     3. ◦ Utilize best practices 
+    1.      ◦ Do not rush
+    1.      ◦ Do not cut corners 
+    1.      ◦ Utilize best practices 
+
 
 • Commit early & commit often. 
 • It doesn't have to be pretty to look at, but it doesn't hurt either!
